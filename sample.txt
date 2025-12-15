@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" 
+          content="IE=edge">
+    <meta name="viewport" 
+          content="width=device-width, 
+                   initial-scale=1.0">
+    <title>HTML5 semantic elements</title>
+    <style>
+        body {
+            background-color: black;
+        }
+        .center {
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: center;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            background-color: rgb(41, 40, 40);
+            height: 8vh;
+        }
+        ol {
+            display: flex;
+        }
+        ol li {
+            list-style: none;
+            padding: 15px;
+        }
+        ol li a {
+            text-decoration: none;
+            color: white;
+        }
+        .container {
+            width: 65vw;
+            height: 65vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border-bottom: 1px solid grey;
+        }
+        section img {
+            position: absolute;
+            left: 3vw;
+            top: 8vh;
+            height: 40vh;
+            width: 60vw;
+            border-radius: 15px;
+        }
+        main {
+            position: absolute;
+            top: 50vh;
+            left: 3vw;
+            right: 7vw;
+        }
+        .mid {
+            display: flex;
+            flex-direction: row;
+​
+        }
+        aside img {
+            height: 65vh;
+            width: 30vw;
+            margin-left: 2vw;
+        }
+        footer {
+            margin-top: 6vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header class="center">
+        <img src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20220510093811/GFGLogo2.png" 
+            alt="GFG logo" 
+             height="50px" 
+             width="50px">
+        <h2>GeeksforGeek</h2>
+    </header>
+    <nav>
+        <ol>
+            <li><a href="#">Contribute</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Events</a></li>
+        </ol>
+    </nav>
+    <div class="mid">
+        <div class="container">
+            <section>
+                <img src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20220509230929/article-300x106.png"
+                     alt="section image">
+            </section>
+            <main>
+                <h2>12 pip Commands For Python Developers</h2>
+                
+                <p>
+                    Python has been preferred over all 
+                    programming languages for technological 
+                    advancement. It is one of the most 
+                    lucrative programming languages that 
+                    is used as the… Read More
+                </p>
+​
+            </main>
+        </div>
+        <aside>
+            <img src=https://media.geeksforgeeks.org/wp-content/uploads/20220509230937/whatnew-300x258.png
+                 alt="aside image">
+        </aside>
+    </div>
+    <footer>
+        All copyrights reserved
+    </footer>
+</body>
+</html>
